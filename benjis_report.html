@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl"><head><meta charset="utf-8"><title>הבורד של בנג'י</title>
+<meta name="claude:search" content="A humorous Hebrew roast report of a friends' WhatsApp group. It opens with the group's failed attempt at a fully answered poll, then six long satirical reports built on real quotes, message rankings, a roast card per member and charts of active hours and months. Bright pink and yellow look. Also known as group chat wrapped, chat analysis or group roast.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;600;700&family=Karantina:wght@700&display=swap">
+<style>
+:root{color-scheme:light dark;--pink:light-dark(#ff7fb0,#6d1640);--bg:light-dark(#fff,#1c0f22);--ink:light-dark(#24103a,#fdeef5);--yel:light-dark(#ffd84d,#ffd84d);--blue:light-dark(#2b3fd6,#93a2ff);--card:light-dark(#fff,#2c1a35);--soft:light-dark(#ffe6f0,#3a2145);--dk:#24103a}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Assistant,Arial,sans-serif;overflow-x:clip}
+h1,h2,h3,.big{font-family:Karantina,Assistant,Impact,sans-serif;line-height:1.02;margin:0;font-weight:700}
+h2{font-size:clamp(40px,7vw,52px)}h3{font-size:34px}p{margin:.5em 0;max-width:62ch}
+.band{padding:clamp(32px,5vw,64px) max(5vw,16px)}.in{max-width:1160px;margin:auto}
+.pink{background:var(--pink)}.yel{background:var(--yel);color:var(--dk)}
+small,.sm{font-size:14px}.scroll a{flex:none}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+
+<style>
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(20px,4vw,56px);align-items:center}
+h1{font-size:clamp(60px,10vw,104px);line-height:.88}
+.hero p{font-size:19px;font-weight:600}
+.vote{background:var(--card);border-radius:18px;padding:clamp(18px,3vw,32px);box-shadow:0 10px 0 #24103a}
+.vote h2{font-size:clamp(34px,5vw,46px)}.opt{margin-top:16px;font-weight:700}.opt span{display:flex;justify-content:space-between;gap:12px}.opt i{display:block;height:22px;border-radius:6px;background:var(--blue);margin-top:5px}
+.dots{display:grid;grid-template-columns:repeat(7,1fr);gap:8px;margin:24px 0 8px}.dots i{aspect-ratio:1;border-radius:50%;background:var(--yel)}.dots i.no{background:none;border:3px dashed var(--ink);opacity:.45}
+a:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+@media(max-width:760px){.hero{grid-template-columns:minmax(0,1fr)}}
+</style>
+<header class="band pink"><div class="in hero"><div>
+<h1>הבורד של בנג'י</h1>
+<p>קראתי את הקבוצה. 20,439 הודעות, 112 סקרים, ובערך שלוש החלטות.</p>
+<p>הבורד על שם בנג'י, שהגיע רק למקום העשירי בכמות ההודעות. ענבל ראשונה בפער שמצדיק התערבות משפחתית.</p>
+<p>הנה הרגע שבו ניסיתם פעם אחת שכולם יענו לסקר.</p></div>
+<div class="vote"><small>עומר, 15.1.2026</small><h2>האם זה יהיה הסקר של 14/14</h2>
+<div class="opt"><span>כן<b>4</b></span><i style="width:80%"></i></div>
+<div class="opt"><span>לא (אבל בזה שאתה עונה אתה עוזר לזה שכן)<b>5</b></span><i style="width:100%"></i></div>
+<div class="dots" id="dots" role="img" aria-label="9 מתוך 14 ענו"></div><b>ענו 9 מתוך 14. אז לא.</b>
+</div>
+</div></header>
+
+<style>
+.rank{display:grid;gap:7px;margin-top:22px}.rank div{display:grid;grid-template-columns:74px minmax(0,1fr);align-items:center;gap:10px;font-weight:700}
+.rank i{display:flex;align-items:center;font-style:normal}.rank b{height:26px;background:var(--pink);border-radius:5px 0 0 5px;flex:none}.rank div:first-child b,.rank .bj b{background:var(--blue)}
+.rank span{padding-inline-start:8px;white-space:nowrap}
+</style>
+<section class="band"><div class="in"><h2>חמישה אנשים מדברים, עשרה קוראים אחר כך</h2>
+<p>62% מההודעות הגיעו מחמישה אנשים. כל השאר מגיעים, רואים 300 הודעות וכותבים "מה הקשר".</p>
+<div class="rank" id="rank"></div></div></section>
+
+<style>
+.polls{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:24px}
+.poll{background:#fff;color:var(--dk);border-radius:14px;padding:14px 16px;display:flex;flex-direction:column;gap:6px}
+.poll strong{font-size:22px;line-height:1.2;overflow-wrap:anywhere}.poll div{border-top:1px solid #24103a33;padding-top:6px;font-weight:600;overflow-wrap:anywhere}.poll em{font-style:normal;margin-top:auto}
+@media(max-width:860px){.polls{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:520px){.polls{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band yel"><div class="in"><h2>איילון איבד את זה, בתשעה סקרים</h2>
+<p>איילון פתח 44 מתוך 112 הסקרים. כמעט כולם שואלים אותו דבר: מי פה. ככה נראית שחיקה מתועדת.</p>
+<div class="polls" id="polls"></div>
+<p>ועוד דבר: ב־16 סקרים הופיעה אופציה שיש בה "גלוך". אדם אחד הפך לתשובה לשאלה "כן או לא".</p></div></section>
+
+<style>
+.who{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:26px}
+.who article{background:var(--soft);border-radius:16px;padding:20px;display:flex;flex-direction:column}
+.who .role{font-weight:700;color:var(--blue)}.who .n{font-size:52px;margin-top:auto;padding-top:10px}
+.who blockquote{margin:10px 0 0;background:var(--card);border-radius:14px 14px 14px 3px;padding:9px 13px;overflow-wrap:anywhere}
+.who blockquote small{display:block;opacity:.75}
+@media(max-width:940px){.who{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:620px){.who{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band"><div class="in"><h2>הצלייה הקצרה</h2><p>אחד אחד, לפי כמות הודעות. אף אחד לא יצא נקי, כולל מי שהזמין את הדוח.</p><div class="who" id="who"></div></div></section>
+
+<style>
+.jump{display:flex;gap:9px;margin-top:20px;padding-bottom:6px}.jump a{background:var(--soft);color:var(--ink);font-weight:700;text-decoration:none;border-radius:10px;padding:10px 15px;min-height:44px}
+.rep{max-width:760px;margin:auto}.rep p{font-size:19px;line-height:1.65;margin:.9em 0;max-width:none}.rep .on{font-weight:700;margin:0 0 6px}
+.ev{margin:22px 0;padding:0;display:grid;gap:3px}.ev div{background:var(--card);color:var(--ink);padding:11px 16px;font-size:18px;font-weight:600;overflow-wrap:anywhere}.ev div:first-child{border-radius:12px 12px 0 0}.ev div:last-child{border-radius:0 0 12px 12px}.ev div:only-child{border-radius:12px}.ev small{display:block;font-weight:400;opacity:.8}
+.wh .ev div{background:var(--soft)}.yel .ev div{background:#fff;color:var(--dk)}
+.end{font-family:Karantina,Assistant,Impact,sans-serif;font-weight:700;font-size:32px!important;line-height:1.12!important}
+</style>
+<section class="band"><div class="in"><h2>שישה דוחות שאף אחד לא ביקש</h2><p>הציטוטים אמיתיים. המסקנות באחריות המערכת, שאין לה.</p>
+<nav class="scroll jump" style="overflow-x:auto" id="jump"></nav></div></section>
+<div id="reps"></div>
+
+<style>
+.duo{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin-top:22px}.duo .big{font-size:64px}
+@media(max-width:700px){.duo{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band pink"><div class="in"><h2>הזוגות שהחזיקו את הקבוצה כבת ערובה</h2>
+<p>כמה פעמים אחד כתב מיד אחרי השני, בשני הכיוונים.</p>
+<div class="duo"><div><div class="big">688</div><h3>ענבל ומאיר</h3><p>היא קצינה, הוא מזכיר לה את זה. לא נרשמה התקדמות.</p></div>
+<div><div class="big">509</div><h3>ענבל ואייל</h3><p>הוא כתב לה "הקצינים של היום" באפריל 2025, ושוב במאי 2026. שנה עברה, החומר לא.</p></div>
+<div><div class="big">616</div><h3>מאיר וידידיה</h3><p>פודקאסט שאף אחד לא נרשם אליו. חצי ממנו באנגלית.</p></div></div></div></section>
+
+<style>
+.talk{display:grid;gap:8px;max-width:640px;margin-top:20px}.talk div{background:var(--soft);padding:9px 14px;border-radius:14px 3px 14px 14px;width:fit-content;max-width:88%}.talk div:nth-child(even){margin-inline-start:auto;background:var(--yel);color:var(--dk);border-radius:3px 14px 14px 14px}.talk b{display:block;font-size:14px}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px}@media(max-width:800px){.two{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band"><div class="in two"><div><h2>492 הודעות ביום, ואפס דייטים</h2>
+<p>24.8.2025, היום העמוס בתולדות הקבוצה. ידידיה שאל בתשע וחצי בבוקר אם גברים משלמים בדייט ראשון. שלוש שעות אחר כך גלוך שאל את השאלה היחידה שחשובה.</p>
+<div class="talk"><div><b>גלוך, 12:30</b>שאני יבין ידידיה יצא לדייט או לא?</div><div><b>מאיר</b>לא</div><div><b>גלוך</b>אז כל הדיבור הזה חסר משמעות</div><div><b>מאיר</b>ממש לא</div></div></div>
+<div><h2>שעון הבנג'יז</h2><p>בנג'י ניסה פעם אחת לנצח את האיחורים בעזרת מתמטיקה. זה החזיק חמש דקות.</p>
+<div class="talk"><div><b>בנג'י, 8.5.26, 16:05</b>פעם קודמת הזמנתי ל21:45 וכולם הגיעו ב22:30</div><div><b>בנג'י</b>אז הפעם דלתות פתוחות מ22:30</div><div><b>גלוך, 16:10</b>כולם יגיעו ב23:15</div><div><b>בנג'י</b>git gud</div></div></div></div></section>
+
+<style>
+.dark{background:var(--dk);color:#fdeef5}.names{list-style:none;padding:0;margin:22px 0 0;display:grid;gap:0}
+.names li{display:grid;grid-template-columns:86px minmax(0,1fr);gap:14px;padding:11px 0;border-top:1px solid #ffffff30;align-items:baseline}.names bdi{font-weight:700;font-size:20px;overflow-wrap:anywhere;color:#ffd84d}.names span{display:block}
+</style>
+<section class="band dark"><div class="in"><h2>13 שינויי שם, חמישה מהם בשמונה דקות</h2><p>ב־10 בפברואר 2026, בין 23:34 ל־23:42, הקבוצה חוותה חמש הפיכות שלטון.</p>
+<ul class="names">
+<li><time>עד 2.26</time><div><bdi>Benji's LESUS 🥬🥬🥬</bdi><span>החזיק כמעט שנה. חסה הייתה תור הזהב.</span></div></li>
+<li><time>10.2.26</time><div><bdi>Benji's Inbal's Girls✨🥺💅🏻🌈👸</bdi><span>ידידיה הציע, ענבל ביצעה. ידידיה: "חסר קצת 🔥🦅".</span></div></li>
+<li><time>10.2.26</time><div><bdi>Benji's Inbal's Girlysss©</bdi><span>גלוך הוסיף זכויות יוצרים, וקבע שאי אפשר לתקן יותר.</span></div></li>
+<li><time>25.4.26</time><div><bdi>Benji's sticksss💪🏻 🪾</bdi><span>ארבע גרסאות בשלוש דקות. הוויכוח היה על העץ.</span></div></li>
+<li><time>11.6.26</time><div><bdi>Benji's restraining order</bdi><span>וייל: "Restraining order feels a bit personal".</span></div></li>
+<li><time>12.10.26</time><div><bdi>Benji's book club</bdi><span>עומר סיים עוד ספר, וכולם שילמו על זה.</span></div></li>
+<li><time>5.11.26</time><div><bdi>Benji's Binjo Board</bdi><span>השם הנוכחי. לפי הקצב, תוקף עד מרץ.</span></div></li></ul></div></section>
+
+<style>
+.ch{display:flex;align-items:flex-end;gap:3px;height:190px;margin-top:18px;direction:ltr}.ch div{flex:1;background:var(--pink);border-radius:4px 4px 0 0}.ch .hi{background:var(--blue)}
+.ax{display:flex;justify-content:space-between;direction:ltr;font-size:14px;padding-top:5px;border-top:2px solid var(--ink)}
+</style>
+<section class="band"><div class="in two"><div><h2>שיא היום: 19:00</h2><p>השעה שבה כולם מגלים שאין תוכנית לערב. חמישי ושישי לבדם הם 40% מההודעות.</p><div class="ch" id="hrs" role="img" aria-label="הודעות לפי שעה, שיא בשעה 19 עם 1,867 הודעות"></div><div class="ax"><span>00</span><span>06</span><span>12</span><span>18</span><span>23</span></div></div>
+<div><h2>מאי 2026: יצאתם מכלל שליטה</h2><p>2,251 הודעות בחודש אחד, פי חמישה מדצמבר 2025. אף אחד לא זוכר מה סוכם.</p><div class="ch" id="mon" role="img" aria-label="הודעות לפי חודש, שיא במאי 2026 עם 2,251 הודעות"></div><div class="ax"><span>4.25</span><span>12.25</span><span>12.26</span></div></div></div></section>
+
+<footer class="band yel"><div class="in"><h2>פסק הדין</h2><p>קבוצה של חברים שלא מסוגלים להחליט איפה נפגשים, ובכל זאת נפגשים כמעט כל שבת. זה מעצבן כמה שזה עובד.</p>
+<p class="sm">מבוסס על ייצוא הצ'אט מ־13.4.2025 עד 22.12.2026. תמונות וסטיקרים נספרו כהודעות אבל לא נראו. "כתב אחרי" ו"הצחיק" הם הערכה לפי סדר ההודעות. דצמבר 2026 חלקי. המספרים אמיתיים, הפרשנות זדונית.</p></div></footer>
+
+<script>{
+const $=i=>document.getElementById(i),f=n=>n.toLocaleString('en-US');
+$('dots').innerHTML=Array.from({length:14},(_,i)=>`<i${i>8?' class="no"':''}></i>`).join('');
+
+const R=[["ענבל",3913],["מאיר",2577],["גלוך",2209],["ידידיה",2127],["איילון",1813],["עומר",1754],["אייל",1333],["סרגו",1141],["אלון",1100],["בנג'י",942],["גיאמי",664],["עדי",335],["וייל",209],["יעל",189],["אלי",133]];
+$('rank').innerHTML=R.map(([n,v])=>`<div${n=="בנג'י"?' class="bj"':''}>${n}<i><b style="width:${v/3913*82}%"></b><span>${f(v)}</span></i></div>`).join('');
+
+const P=[["30.5.25","מי פה?","כן / לא / בשביל גלוך","עוד אדם מתפקד."],["21.7.25","בא לארבעת המופלאים","כן, רק בשביל לראות את doom בסוף / לא, יש לי קקי","סימן אזהרה ראשון."],["10.7.26","בא היום בערב","כע / לע","האותיות מתחילות ליפול."],["7.8.26","השלימו את השאלה: \"** ** ****\"?","כע / לע","השאלה עצמה הפכה לחידה."],["28.8.26","¿","● / ○","10 אנשים ענו. זו הבעיה האמיתית."],["20.11.26","💣︎❄︎ ☠︎🏱︎☝︎💧︎ ☟💧︎👌︎❄︎✍︎","👍︎✌︎ / 👎︎✋︎","אלון ענה: \"אין בעיה\"."],["26.11.26","01010111 01101000 01101111…","עוד בינארי","גלוך תרגם. איילון: \"אתה לא כיף\"."],["8.12.26","今週末、誰がいる？","いるよ、何でもOK / 今回は不在","7 נוכחים, ביפנית."],["18.12.26","סקר רגיל כי אין לי כוחות","🧑‍🎨 / 🇮🇱","גם זה לא היה סקר רגיל."]];
+$('polls').innerHTML=P.map(([d,q,o,c])=>`<div class="poll"><small>${d}</small><strong dir="auto">${q}</strong>${o.split(' / ').map(x=>`<div dir="auto">${x}</div>`).join('')}<em>${c}</em></div>`).join('');
+
+const Q=(...a)=>`<div class="ev">${a.map(([w,t])=>`<div dir="auto">${t}<small dir="rtl">${w}</small></div>`).join('')}</div>`;
+const D=[
+["inbal","ענבל","אגף התחקירים של הקבוצה","wh",`<p>יש אנשים שחווים אירוע, ויש ענבל, שפותחת עליו תחקיר. הצעת נישואים? תחקיר. חברים שקבעו משהו בלעדיה? הנחות יסוד שגויות. היא לא בקבוצת וואטסאפ. היא בחמ"ל שבמקרה יש בו סטיקרים.</p>${Q(["ענבל, 21.9.25","למי שהספיק לשכוח את התחקיר הטוב ביותר בתולדות האנושות"])}<p>כך היא מציגה מסמך שכתבה בעצמה. ועדת הפרס מנתה אדם אחד, והוא היה עייף. גם את שרשרת הפיקוד היא דאגה לעדכן, למקרה שמישהו חשב שמדובר בחברים:</p>${Q(["ענבל, 26.9.25","קודם כל אני הקצינה הבכירה פה"],["ענבל, 15.2.26","ברו הדיון יתחיל היום וימשיך שבוע הבא"])}<p>ואז מגיעה השעה אחת בלילה, והיא נפרדת מכולם בהצהרה בריאותית:</p>${Q(["ענבל, 25.5.26, 01:01","טוב זמן לישון! פחות מ7 מטכלי!"])}<p class="end">ממצאי התחקיר: היא יודעת בדיוק מה הבעיה, מי אחראי ומה הלקח. הלקח נדחה לשבוע הבא.</p>`],
+["gluch","גלוך","הייתי מגיע, אך","pink",`<p>גלוך הוא חבר נאמן שתמיד היה מגיע. שימו לב לזמן הדקדוקי. ב־29 בינואר 2026 הוא הסביר בתוך חמש דקות, פעמיים, למה האשמה בכם:</p>${Q(["גלוך, 19:36","הייתי מגיע אם הייתם מודיעים מוקדם יותר 😑"],["גלוך, 19:41","אם הייתי רואה את ההודעה מוקדם יותר הייתי בא"])}<p>בגרסה הראשונה לא הודעתם. בגרסה השנייה הודעתם והוא לא ראה. עוד חמש דקות והיינו מגלים שהוא בעצם היה שם. גם כשהוא רוצה לארח, יש סעיף קטן:</p>${Q(["גלוך, 5.9.25","אני הייתי יכול לארח אך כמה אנשים לא מוזמנים אצלי"])}<p>הזמנה פתוחה, עם רשימה שחורה. ואם חשבתם שלפחות באחת בלילה הוא נח, הוא דווקא אז פותח את המחלקה לכלכלה:</p>${Q(["גלוך, 25.5.26, 01:09","קומוניזם זה בעצם כפיטלזם אך בתמיכה של המדינה רק שתדע"])}<p>"רק שתדע". משפט שמילטון פרידמן וקרל מרקס היו קוראים ביחד, בשתיקה, מחזיקים ידיים.</p><p class="end">לאדם הזה יש דעה על הכול, אך הוא בדיוק מחק אותה.</p>`],
+["omer","עומר","יומן אכילה של אדם בהכחשה","wh",`<p>ב־28 במאי 2026 עומר ניסה להיגמל. הוא החזיק מעמד שלוש שעות וחצי. להלן התיעוד המלא:</p>${Q(["עומר, 19:01","אפשר גם לא ווינגז"],["עומר, באותה דקה","אכלתי עכשיו מלא כנפיים"],["עומר, 22:21","אכלתי 2 קילו כנפיים"],["עומר, 22:31","יש בווינגז בירה!"])}<p>כלומר הגמילה התחילה אחרי שכבר אכל, ונגמרה בחזרה לזירת הפשע. בין לבין הוא דיווח משקל, כמו דייג. זה לא חדש. כבר באפריל 2025 הוא הגדיר תנאי סף להשתתפות באירוע חברתי:</p>${Q(["עומר, 24.4.25","אפשרי אבל רק אם אוכלים המון כנפיים"])}<p>הדבר היחיד שהוא בולע מהר יותר הוא ספרים. בשתיים מתוך שתי ההתמכרויות הוא מגיע לסוף, מביט בקערה הריקה, ומבקש המשך:</p>${Q(["עומר, 17.9.26","בבקשה בבקשה תגידו לי שיצא כבר ספר המשך"])}<p class="end">סנדרסון כותב מהר, התרנגולות מתרבות מהר, ושניהם לא עומדים בקצב.</p>`],
+["burger","אלון ושות'","משבר ההמבורגרים הגדול","yel",`<p>ב־8 במאי 2026 קרסה הכלכלה המקומית. מתברר שהקבוצה מנהלת מערכת אשראי שלמה, לא מפוקחת, שבה המטבע הוא המבורגר והבטוחה היא השירות הצבאי של אלון.</p>${Q(["עומר, 11:22","אז אני מקבל המבורגר?"],["ענבל, 11:23","אתה יכול לקנות לעצמך המבורגר"],["ענבל, 12:08, לאלון","אתה חייב לי המבורגר"],["אלון, 12:45","ולא זכור לי שקיבלתי המבורגר"])}<p>בשלב הזה ענבל הציעה הסדר חוב. קראו לאט, רצוי עם רואה חשבון:</p>${Q(["ענבל, 12:46","אם תקנה לי המבורגר על ההתערבות שהפסדת בה אז עומר יקנה לך המבורגר על ההתערבות שהוא הפסיד לך"])}<p>במילים אחרות, שלושה אנשים היו יכולים פשוט ללכת לאכול. במקום זה הם בנו פירמידה עם צ'יפס. דקה אחר כך היא נזכרה שעומר אולי כבר שילם, ובשעה 12:59 נשבר גם הדרג הבכיר:</p>${Q(["ענבל, 12:59","פשוט תקנה לי המבורגר וזהו"])}<p class="end">נכון לדצמבר אלון מצפה לשלושה. השוק מתייחס לזה כאל אג"ח זבל, עם חמוצים.</p>`],
+["benji","בנג'י","הממלכה של אמא של בנג'י","wh",`<p>הקבוצה קרויה על שם בנג'י, אבל כל מי שניסה לקבוע אצלו יודע שהוא דובר הארמון. ההחלטות מתקבלות בקומה מעליו.</p>${Q(["בנג'י, 18.4.25","אבל אם נפגשים אצלי מחר אז אולי עדיף אצל מאיר הערב להרגיע את הרוחות (אמא שלי)"])}<p>שימו לב למדיניות החוץ: מאיר משמש מדינת חיץ. הציבור מצידו אימץ את הפרוטוקול המלא, עם תארים:</p>${Q(["מאיר, 21.9.25","אין אישור מהוד מעלתה גברת אמא של בנג'י עדיין"],["גלוך, 13.3.26","גברת הוד מעלתה אמא של בנג׳י לא תאשר"])}<p>שני אנשים שלא מסכימים על שום דבר, ומיושרים לגמרי על סדר הדין. גם בנג'י עצמו מדווח מהמשא ומתן כמו שליח מיוחד שחזר בידיים ריקות:</p>${Q(["בנג'י, 6.4.26","הצעתי, אמא שלי אמרה שאי אפשר…"])}<p class="end">היא לא בקבוצה, לא כתבה הודעה אחת, ויש לה זכות וטו. זו האישה היחידה כאן שמבינה איך מנהלים סקר.</p>`],
+["dating","מאיר וידידיה","המכון לזוגיות תאורטית","pink",`<p>ב־24 באוגוסט 2025 שני רווקים פתחו מכון מחקר. ידידיה הביא את השאלה, מאיר הביא סטטיסטיקה, ואף אחד לא הביא ניסיון. נבדוק את הסמכות המקצועית של ראש המכון:</p>${Q(["עומר, 12:27","עם כמה נשים התחלת לעומת כמה התחילו איתך?"],["מאיר, 12:27","0-0"],["ענבל, 12:27","מאיר אתה יודע שזה שקר"],["מאיר, 12:27","שקט"],["מאיר, 12:27","2-1 / או יותר נכון / 1-2"])}<p>דקה אחת, שלוש תוצאות סופיות. הוא המשיך לערוך את הטבלה גם אחרי שריקת הסיום. לשאלת איתור המועמדות יש למכון שיטה מדעית:</p>${Q(["מאיר, 10:56","לזה יש את סבא שלי הוא מכיר את כולם"])}<p>סבא של מאיר, מסתבר, הוא אפליקציה. ידידיה, מנגד, מאמין בגישה פסיבית יותר, הידועה בעולם המחקר כ"להיות דג":</p>${Q(["ידידיה, 12:39","You know me / Eventually some woman will catch me"])}<p class="end">המכון סגר את היום עם מאות הודעות, שתי תאוריות ואפס טלפונים.</p>`]];
+$('jump').innerHTML=D.map(d=>`<a href="#${d[0]}">${d[1]}</a>`).join('');
+$('reps').innerHTML=D.map(([id,n,t,c,b])=>`<section class="band ${c}" id="${id}"><article class="rep"><p class="on">${n}</p><h2>${t}</h2>${b}</article></section>`).join('');
+
+const W=[
+["ענבל","מנכ\"לית הקבוצה, בהתנדבות ובלי שינה","כותבת כמעט הודעה מכל חמש. אחראית גם ליותר ממחצית אזכורי השינה בקבוצה, בעיקר כדי לדווח שאין לה.",320,"הודעות בין חצות לחמש בבוקר","אני לא רוצה לחיות שנה שלמה על 5 שעות שינה","17.5.26"],
+["מאיר","הקומיקאי שלא צוחק","לפי התגובות, הוא מצחיק את הקבוצה יותר מכולם. הוא עצמו צחק בכתב עשר פעמים ב־20 חודשים, כנראה בטעות.",10,"צחוקים כתובים ב־2,577 הודעות","לפני דייט ראשון צריך שלב של סטוקינג!!!","24.8.25"],
+["גלוך","שר ההיסטוריה המשוכתבת","הזמין את הדוח הזה, אז נתחיל מהראיות שהוא השמיד. שיאן העריכות, שיאן המחיקות, והאדם האחרון בישראל שכותב \"אך\" בוואטסאפ.",38,"הודעות שמחק, יותר מכל השאר ביחד","לא לצטט אותי בבקשה רוב תודות","2.11.26"],
+["ידידיה","✨ השר לענייני נצנצים ✨","מתחיל דיון פילוסופי בעברית, עובר לאנגלית באמצע, ומסיים בנשר. הדייט שעליו דנו חצי יום לא התקיים.",53,"נצנצים ✨ שפוזרו בצ'אט","Women fish me / Fish empathize with me","24.8.25"],
+["איילון","הלמ\"ס, אחרי התמוטטות","כתב 23 מתוך 31 ה־Bruh בקבוצה. התחיל עם \"מי פה\" והגיע ליפנית. בשלב הבא הסקר יישלח ביונת דואר.",44,"סקרים שפתח","סקר רגיל כי אין לי כוחות","18.12.26"],
+["עומר","תולעת ספרים ברוטב באפלו","שני מצבים: מחפש כנפיים או מכריז שסיים עוד ספר. קורא מהר יותר מהקצב שבו הקבוצה מחליטה איפה אוכלים.",19,"הודעות על ווינגז, מקום ראשון","זה יקר כל העסק הזה של לקנות ספר כל יומיים","20.10.26"],
+["אייל","אדם עם ארבע מילים","יש לו משפט אחד והוא משתמש בו על כולם. 110 פרצופי מסיבה 🥳, ורוב האנרגיה שנשארה הולכת לריב עם ענבל על דיונים.",7,"פעמים \"מי שחותם סותם\"","לא יושב בדיונים כל היום כמו המון קצינים","30.4.26"],
+["סרגו","מונית, קונדיטוריה, פנים חתומות","מציע איסוף מהרכבת ומביא עוגיות, ולא מוציא מעצמו חחח. ספרתי. אפילו לא אחד.",0,"\"חחח\" ב־1,141 הודעות","אגב אל תצפו לעוגיות היום, הן יגיעו מחר","11.7.25"],
+["אלון","תובע המבורגרים סדרתי","ממוצע של שלוש מילים להודעה, ואחת מהן ביזיון. את ההמבורגרים שמגיעים לו הוא זוכר טוב יותר מימי הולדת.",6,"מתוך 7 ה\"ביזיון\" בקבוצה","יו עוד שלושה חודשים יש לי 3 המבורגרים","1.12.26"],
+["בנג'י","בעל הבית, תלוי באישור אמא","הקבוצה על שמו, הבורד על שמו, והוא במקום העשירי. מארח בשמחה, בכפוף לוועדת חריגים של אמא.",942,"הודעות בקבוצה שקרויה על שמו","זה צריך לעבור אישור כמות אנשים אצל אמא שלי","6.4.26"],
+["גיאמי","הרב, הדובר ומחלקת המשלוחים","כותב את ההודעות הכי ארוכות בממוצע. פתח בפסוק רומנטי, חלק חשבו שיש היריון. הוא הודיע שהגיע שולחן.",7.2,"מילים להודעה בממוצע, שיא קבוצתי","אנו שמחים לבשר על הגעת השולחן לרעננה","16.2.26"],
+["עדי","תקציב הזיקוקים של הקבוצה","335 הודעות בלבד, אבל כל מזל טוב מגיע עם פירוטכניקה. אם כתוב \"טובבבבב\" עם שורה של פרצופים, זה הוא.",67,"אימוג'י 🥳","אני בכללי משתדל לא לראות קצינים","30.4.25"],
+["וייל","כתב לענייני אסונות אישיים","מופיע פעם בכמה שבועות, מדווח על קטסטרופה ונעלם. לאחרונה: הזקן.",209,"הודעות, רובן עדכוני נזק","היה פשלה רצינית בתהליך קיצור הזקן שלי הבוקר","25.11.26"],
+["יעל","המצטרפת המאוחרת","הגיעה באפריל 2026, קראה את החדר בתוך חמישה ימים, וירתה.",189,"הודעות מאז אפריל","קצינים בצהל.. קשה להם עם הטכנולוגיה","30.4.26"],
+["אלי","המארח הכי פחות נלהב בארץ","יש בית, אין כוח. 133 הודעות, אף חחח, והזמנות שנשמעות כמו בקשה שלא תבואו.",133,"הודעות. מקום אחרון, בכבוד","אפשר אצלי אבל אני עייף ולא קניתי כיבוד","6.11.26"]];
+$('who').innerHTML=W.map(([n,r,t,v,l,q,d])=>`<article><h3>${n}</h3><div class="role">${r}</div><p>${t}</p><div class="big n">${f(v)}</div><div class="sm">${l}</div><blockquote dir="auto">${q}<small>${d}</small></blockquote></article>`).join('');
+const C=(id,a)=>{const m=Math.max(...a);$(id).innerHTML=a.map(v=>`<div${v===m?' class="hi"':''} style="height:${v/m*100}%"></div>`).join('')};
+C('hrs',[632,214,83,73,9,19,72,302,321,902,901,1209,1427,939,1224,1466,1591,1337,1610,1867,1552,1220,997,472]);
+C('mon',[1173,953,722,1083,1290,1381,1092,500,451,712,844,558,868,2251,907,1219,790,859,982,842,962]);
+}</script></body></html>
